@@ -1,0 +1,16 @@
+# 虛擬環境 (最重要！絕對不要上傳)
+.venv/
+venv/
+env/
+
+# Python 快取
+__pycache__/
+*.pyc
+
+# 工具快取
+.ruff_cache/
+.uv/
+
+# 作業系統產生的檔案
+.DS_Store
+Thumbs.db
